@@ -1,0 +1,276 @@
+{
+  "site": {
+    "title": "Kyi Phyu Sin - Civil Engineer Portfolio",
+    "metaDescription": "Civil Engineer with expertise in BIM, structural design, and engineering software",
+    "metaKeywords": "Civil Engineer, BIM, AutoCAD, ETABS, SAP2000, Structural Design, Bangkok"
+  },
+  "profile": {
+    "name": "Kyi Phyu Sin",
+    "professionalTitle": "Civil Engineer",
+    "heroRoles": [
+      "Civil Engineer",
+      "BIM Specialist",
+      "Structural Designer",
+      "Project Manager"
+    ],
+    "profilePhoto": "assets/img/my-profile-img.jpg",
+    "heroImage": "assets/img/hero-bg.jpg",
+    "socialLinks": [
+      {
+        "platform": "linkedin",
+        "icon": "bi-linkedin",
+        "label": "LinkedIn",
+        "url": "https://linkedin.com/in/kyi-phyu-sin15"
+      }
+    ]
+  },
+  "about": {
+    "sectionDescription": "Civil Engineer with a strong foundation in structural design, BIM, and advanced engineering software. Experienced in collaborative projects, environmental assessments, and resilient infrastructure design. Skilled in Mathcad for applied calculations, analysis, and technical documentation.",
+    "heading": "Civil Engineer & BIM Specialist",
+    "intro": "Experienced in structural design, Building Information Modeling (BIM), and advanced engineering software including AutoCAD, ETABS, SAP2000, and Revit. Passionate about resilient infrastructure and sustainable construction practices.",
+    "body": "Winner of the 2024 Seismic-Resistant Model Building Competition at Asian Institute of Technology, representing Rangsit University against 18 universities from 7 countries. Currently supporting earthquake response efforts in Myanmar through rapid damage assessment volunteer work.",
+    "facts": [
+      {
+        "label": "Degree",
+        "value": "Bachelor of Engineering (Civil)"
+      },
+      {
+        "label": "Phone",
+        "value": "+66 9 79970199",
+        "href": "tel:+66979970199"
+      },
+      {
+        "label": "City",
+        "value": "Bangkok, Thailand"
+      },
+      {
+        "label": "Email",
+        "value": "kyiphyusin15@gmail.com",
+        "href": "mailto:kyiphyusin15@gmail.com"
+      },
+      {
+        "label": "University",
+        "value": "Rangsit University"
+      },
+      {
+        "label": "Languages",
+        "value": "Burmese, English, Thai"
+      },
+      {
+        "label": "LinkedIn",
+        "value": "kyi-phyu-sin15",
+        "href": "https://linkedin.com/in/kyi-phyu-sin15"
+      },
+      {
+        "label": "Status",
+        "value": "Available"
+      }
+    ]
+  },
+  "skills": {
+    "sectionDescription": "Technical expertise in design, modeling, analysis software, and multilingual communication abilities",
+    "items": [
+      {
+        "name": "AutoCAD (2D/3D)",
+        "level": 90
+      },
+      {
+        "name": "Revit BIM",
+        "level": 85
+      },
+      {
+        "name": "ETABS",
+        "level": 80
+      },
+      {
+        "name": "Burmese",
+        "level": 100
+      },
+      {
+        "name": "SAP2000",
+        "level": 80
+      },
+      {
+        "name": "MathCAD",
+        "level": 75
+      },
+      {
+        "name": "3D Max",
+        "level": 70
+      },
+      {
+        "name": "English",
+        "level": 100
+      }
+    ]
+  },
+  "resume": {
+    "sectionDescription": "Civil Engineer with expertise in BIM, structural design, and resilient infrastructure. Proven track record in collaborative projects, environmental assessments, and award-winning seismic design.",
+    "resumeUrl": "resume.pdf",
+    "summaryTitle": "Kyi Phyu Sin",
+    "summaryText": "Civil Engineer with a strong foundation in structural design, BIM, and advanced engineering software. Experienced in collaborative projects, environmental assessments, and resilient infrastructure design. Winner of 2024 Seismic-Resistant Model Building Competition.",
+    "summaryPoints": [
+      "Bangkok, Thailand",
+      "+66 9 79970199",
+      "kyiphyusin15@gmail.com",
+      "https://linkedin.com/in/kyi-phyu-sin15"
+    ],
+    "education": [
+      {
+        "degree": "Bachelor of Engineering (Civil)",
+        "period": "2022 - 2025",
+        "institution": "Rangsit University, Thailand",
+        "details": [
+          "Thesis: Leveraging BIM as a Tool for Enhancing Construction Management Practice (A Case Study Approach)",
+          "Major Achievement: Winner of Seismic-Resistant Model Building Competition 2024 at Asian Institute of Technology, representing Rangsit University against 18 universities from 7 countries."
+        ]
+      }
+    ],
+    "certifications": [
+      "BIM Fundamentals for Engineers",
+      "AutoCAD 2D 3D",
+      "Revit for Structural Engineering",
+      "N8N-automation"
+    ],
+    "experiences": [
+      {
+        "title": "Marketing Engineer",
+        "period": "Jun 2025 - Present",
+        "organization": "Civil Master Solution Company Limited (CMS)",
+        "location": "Bangkok, Thailand",
+        "bullets": [
+          "Assisted in the design and supervision of industrial flooring projects using reinforced concrete systems",
+          "Supported engineering teams with AutoCAD for technical drawings and documentation",
+          "Managed marketing and social media events for branding and client engagement",
+          "Conducted material research on synthetic fibers, steel fibers, and joint systems to improve construction efficiency",
+          "Gained hands-on experience in project management workflows and quality control for large-scale industrial facilities"
+        ]
+      },
+      {
+        "title": "Rapid Damage Assessment Volunteer",
+        "period": "April 2025 - Present",
+        "organization": "Earthquake Response - Myanmar",
+        "location": "Remote",
+        "bullets": [
+          "Supporting remote assessment of structural damage following the 7.7 magnitude earthquake in Myanmar",
+          "Collaborating via online platforms to collect and categorize building damage reports",
+          "Contributing to humanitarian relief efforts through technical structural analysis"
+        ]
+      },
+      {
+        "title": "Surveyor Intern",
+        "period": "Jun 2020 - Jul 2020",
+        "organization": "E Guard Environmental Service",
+        "location": "Myanmar",
+        "bullets": [
+          "Conducted on-site inspections along the Water Treatment & Distribution Project route (Tanintharyi-Myeik)",
+          "Collected and analyzed field data: water quality, soil, vegetation, and wildlife",
+          "Evaluated environmental impacts on ecosystems, water resources, soil, and biodiversity",
+          "Prepared comprehensive Environmental Impact Assessment (EIA) reports"
+        ]
+      },
+      {
+        "title": "Student Intern",
+        "period": "Nov 2019 - Jan 2020",
+        "organization": "Myeik Water Distribution Project",
+        "location": "Myanmar",
+        "bullets": [
+          "Used AutoCAD and scale modeling to develop models for water treatment factory project",
+          "Assisted in design and construction phases of the Tanintharyi River project",
+          "Gained experience working with Thai Engineers in a diverse multicultural environment"
+        ]
+      }
+    ]
+  },
+  "portfolio": {
+    "sectionDescription": "Showcasing engineering projects, BIM models, structural designs, and professional achievements in civil engineering and infrastructure development",
+    "projects": [
+      {
+        "slug": "bim-construction-management",
+        "title": "BIM for Construction Management",
+        "subtitle": "6-Storey RC Building Case Study",
+        "coverImage": "assets/img/portfolio/BIM_1.jpg",
+        "galleryImages": [
+          "assets/img/portfolio/BIM_1.jpg",
+          "assets/img/portfolio/BIM_2.jpg",
+          "assets/img/portfolio/BIM_3.jpg"
+        ],
+        "category": "Academic Project",
+        "projectType": "BIM & Construction Management",
+        "building": "6-Storey RC Structure",
+        "tools": "Revit, AutoCAD, Excel",
+        "lodLevel": "300",
+        "documentUrl": "https://docs.google.com/document/d/1OoZyTSRQxgKMZtEw8H0sSRlbwObl2IfEQFE2-ga8FrA/edit?usp=drivesdk",
+        "overview": "Applied Building Information Modeling (BIM) to improve quantity takeoff accuracy, time efficiency, and workflow flexibility. Compared BIM-based quantity extraction (Revit) with traditional manual methods (AutoCAD + Excel) for a mid-rise RC building.",
+        "keySkills": [
+          "BIM Modeling (LOD 300) - Autodesk Revit",
+          "Quantity Takeoff & Cost Support",
+          "Manual vs BIM Comparison Analysis",
+          "AutoCAD & Excel for Engineering Calculations"
+        ],
+        "outcomes": [
+          "Achieved higher accuracy and reduced human error using BIM",
+          "Demonstrated faster quantity updates under design changes",
+          "Highlighted BIM's value in construction management decision-making"
+        ],
+        "descriptionParagraphs": [
+          "This project investigates the application of Building Information Modeling (BIM) as a tool for enhancing construction management practices, using a 6-storey reinforced concrete building as a case study. The study focuses on evaluating BIM's effectiveness in quantity takeoff, accuracy, time efficiency, and workflow flexibility, compared with traditional manual methods.",
+          "A LOD 300 structural BIM model was developed using Autodesk Revit, covering key elements such as foundations, columns, beams, slabs, and stairs. Automated quantity takeoff results generated from Revit were systematically compared with manual quantity calculations performed using 2D AutoCAD drawings and Microsoft Excel. The comparison was based on accuracy of quantities, time required for extraction, and adaptability to design changes.",
+          "The findings demonstrate that BIM-based quantity takeoff provides higher accuracy, reduced human error, and significant time savings, particularly when design revisions occur. In contrast, manual methods were more time-consuming and prone to calculation inconsistencies. Overall, the study confirms that BIM is a powerful decision-support tool that enhances efficiency, reliability, and control in construction management, supporting its wider adoption in real-world projects."
+        ],
+        "keywords": [
+          "BIM",
+          "Quantity Takeoff",
+          "Construction Management",
+          "Revit",
+          "RC Structures",
+          "LOD 300"
+        ]
+      }
+    ]
+  },
+  "specialties": {
+    "sectionDescription": "Professional civil engineering expertise in structural design, BIM implementation, and sustainable infrastructure solutions",
+    "items": [
+      {
+        "icon": "bi-buildings",
+        "title": "Structural Design",
+        "description": "Design and analysis of buildings and structures using ETABS, SAP2000, and advanced structural engineering principles for optimal safety and performance"
+      },
+      {
+        "icon": "bi-box-seam",
+        "title": "BIM Implementation",
+        "description": "Building Information Modeling services using Revit for enhanced construction management, collaboration, and project visualization"
+      },
+      {
+        "icon": "bi-pencil-square",
+        "title": "AutoCAD Drafting",
+        "description": "Professional 2D and 3D technical drawings and documentation for construction projects and engineering designs"
+      },
+      {
+        "icon": "bi-tree",
+        "title": "Environmental Assessment",
+        "description": "Environmental Impact Assessment (EIA) and field data collection for sustainable infrastructure development projects"
+      },
+      {
+        "icon": "bi-calculator",
+        "title": "Engineering Analysis",
+        "description": "Advanced calculations and technical analysis using MathCAD for structural integrity and performance optimization"
+      },
+      {
+        "icon": "bi-shield-check",
+        "title": "Seismic Design",
+        "description": "Earthquake-resistant structural design and seismic assessment for resilient infrastructure in high-risk zones"
+      }
+    ]
+  },
+  "contact": {
+    "sectionDescription": "Feel free to reach out for collaboration, project inquiries, or professional opportunities",
+    "location": "Bangkok, Thailand",
+    "phone": "+66 9 79970199",
+    "email": "kyiphyusin15@gmail.com",
+    "linkedinLabel": "kyi-phyu-sin15",
+    "linkedinUrl": "https://linkedin.com/in/kyi-phyu-sin15",
+    "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d497698.77490949394!2d100.35481858471697!3d13.724474136766092!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x311d6032280d61f3%3A0x10100b25de24820!2sBangkok%2C%20Thailand!5e0!3m2!1sen!2sus!4v1703438400000!5m2!1sen!2sus"
+  }
+}

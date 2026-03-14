@@ -42,27 +42,28 @@
     <i class="header-toggle d-xl-none bi bi-list"></i>
 
     <div class="profile-img">
-      <img src="assets/img/my-profile-img.jpg" alt="" class="img-fluid rounded-circle">
+      <img src="assets/img/my-profile-img.jpg" alt="Kyi Phyu Sin" class="img-fluid rounded-circle" id="header-profile-photo">
     </div>
 
     <a href="index.html" class="logo d-flex align-items-center justify-content-center">
       <!-- Uncomment the line below if you also wish to use an image logo -->
       <!-- <img src="assets/img/logo.png" alt=""> -->
-      <h1 class="sitename">Kyi Phyu Sin</h1>
+      <h1 class="sitename" id="site-name">Kyi Phyu Sin</h1>
     </a>
 
-    <div class="social-links text-center">
-      <a href="https://linkedin.com/in/kyi-phyu-sin15" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
+    <div class="social-links text-center" id="social-links">
+      <a href="https://linkedin.com/in/kyi-phyu-sin15" class="linkedin" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i></a>
     </div>
 
     <nav id="navmenu" class="navmenu">
       <ul>
-        <li><a href="#hero"><i class="bi bi-house navicon"></i>Home</a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
-        <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
-        <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i> Specialties</a></li>
-        <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+        <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+        <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
+        <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+        <li><a href="index.html#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li>
+        <li><a href="index.html#services"><i class="bi bi-hdd-stack navicon"></i> Specialties</a></li>
+        <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+        <li><a href="admin.html"><i class="bi bi-sliders navicon"></i> Manage Content</a></li>
       </ul>
     </nav>
 
@@ -73,11 +74,11 @@
     <!-- Page Title -->
     <div class="page-title dark-background">
       <div class="container d-lg-flex justify-content-between align-items-center">
-        <h1 class="mb-2 mb-lg-0">BIM Project Details</h1>
+        <h1 class="mb-2 mb-lg-0" id="project-page-title">BIM Project Details</h1>
         <nav class="breadcrumbs">
           <ol>
             <li><a href="index.html">Home</a></li>
-            <li class="current">BIM Project</li>
+            <li class="current" id="project-breadcrumb">BIM Project</li>
           </ol>
         </nav>
       </div>
@@ -109,7 +110,7 @@
                 }
               </script>
 
-              <div class="swiper-wrapper align-items-center">
+              <div class="swiper-wrapper align-items-center" id="project-gallery">
 
                 <div class="swiper-slide">
                   <img src="assets/img/portfolio/BIM_1.jpg" alt="BIM Project View 1">
@@ -131,7 +132,7 @@
           <div class="col-lg-4">
             <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
               <h3>Project Information</h3>
-              <ul>
+              <ul id="project-info-list">
                 <li><strong>Category</strong>: Academic Project</li>
                 <li><strong>Type</strong>: BIM & Construction Management</li>
                 <li><strong>Building</strong>: 6-Storey RC Structure</li>
@@ -142,14 +143,14 @@
             </div>
             <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
               <h2>Key Skills & Tools</h2>
-              <ul>
+              <ul id="project-key-skills">
                 <li><strong>BIM Modeling (LOD 300)</strong> – Autodesk Revit</li>
                 <li><strong>Quantity Takeoff</strong> & Cost Support</li>
                 <li><strong>Manual vs BIM</strong> Comparison Analysis</li>
                 <li><strong>AutoCAD & Excel</strong> for Engineering Calculations</li>
               </ul>
               <h3 class="mt-4">Key Outcomes</h3>
-              <ul>
+              <ul id="project-outcomes">
                 <li>Achieved higher accuracy and reduced human error using BIM</li>
                 <li>Demonstrated faster quantity updates under design changes</li>
                 <li>Highlighted BIM's value in construction management decision-making</li>
@@ -169,37 +170,39 @@
         
         <div class="row">
           <div class="col-lg-12">
-            <h2>Leveraging BIM for Construction Management Enhancement</h2>
-            <h4 class="text-muted mb-4">6-Storey Reinforced Concrete Building – Case Study</h4>
+            <h2 id="project-main-title">Leveraging BIM for Construction Management Enhancement</h2>
+            <h4 class="text-muted mb-4" id="project-subtitle">6-Storey Reinforced Concrete Building – Case Study</h4>
             
             <h3 class="mt-4">Overview</h3>
-            <p>
+            <p id="project-overview">
               Applied Building Information Modeling (BIM) to improve quantity takeoff accuracy, time efficiency, and workflow flexibility. 
               Compared BIM-based quantity extraction (Revit) with traditional manual methods (AutoCAD + Excel) for a mid-rise RC building.
             </p>
 
             <h3 class="mt-4">Detailed Description</h3>
-            <p>
-              This project investigates the application of Building Information Modeling (BIM) as a tool for enhancing construction management practices, 
-              using a 6-storey reinforced concrete building as a case study. The study focuses on evaluating BIM's effectiveness in quantity takeoff, 
-              accuracy, time efficiency, and workflow flexibility, compared with traditional manual methods.
-            </p>
-            <p>
-              A LOD 300 structural BIM model was developed using Autodesk Revit, covering key elements such as foundations, columns, beams, slabs, 
-              and stairs. Automated quantity takeoff results generated from Revit were systematically compared with manual quantity calculations 
-              performed using 2D AutoCAD drawings and Microsoft Excel. The comparison was based on accuracy of quantities, time required for extraction, 
-              and adaptability to design changes.
-            </p>
-            <p>
-              The findings demonstrate that BIM-based quantity takeoff provides higher accuracy, reduced human error, and significant time savings, 
-              particularly when design revisions occur. In contrast, manual methods were more time-consuming and prone to calculation inconsistencies. 
-              Overall, the study confirms that BIM is a powerful decision-support tool that enhances efficiency, reliability, and control in 
-              construction management, supporting its wider adoption in real-world projects.
-            </p>
+            <div id="project-description-paragraphs">
+              <p>
+                This project investigates the application of Building Information Modeling (BIM) as a tool for enhancing construction management practices, 
+                using a 6-storey reinforced concrete building as a case study. The study focuses on evaluating BIM's effectiveness in quantity takeoff, 
+                accuracy, time efficiency, and workflow flexibility, compared with traditional manual methods.
+              </p>
+              <p>
+                A LOD 300 structural BIM model was developed using Autodesk Revit, covering key elements such as foundations, columns, beams, slabs, 
+                and stairs. Automated quantity takeoff results generated from Revit were systematically compared with manual quantity calculations 
+                performed using 2D AutoCAD drawings and Microsoft Excel. The comparison was based on accuracy of quantities, time required for extraction, 
+                and adaptability to design changes.
+              </p>
+              <p>
+                The findings demonstrate that BIM-based quantity takeoff provides higher accuracy, reduced human error, and significant time savings, 
+                particularly when design revisions occur. In contrast, manual methods were more time-consuming and prone to calculation inconsistencies. 
+                Overall, the study confirms that BIM is a powerful decision-support tool that enhances efficiency, reliability, and control in 
+                construction management, supporting its wider adoption in real-world projects.
+              </p>
+            </div>
 
             <div class="mt-4 p-3 bg-light rounded">
               <h4>Keywords</h4>
-              <p class="mb-0">
+              <p class="mb-0" id="project-keywords">
                 <span class="badge bg-primary me-2">BIM</span>
                 <span class="badge bg-primary me-2">Quantity Takeoff</span>
                 <span class="badge bg-primary me-2">Construction Management</span>
@@ -241,6 +244,7 @@
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
+  <script src="assets/js/portfolio-content.js"></script>
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
 

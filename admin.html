@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Portfolio Content Manager</title>
+  <meta content="Manage portfolio text, projects, images, and contact details without editing code." name="description">
+  <meta content="portfolio admin, civil engineer portfolio editor" name="keywords">
+
+  <link href="favicon.ico" rel="icon" type="image/x-icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet">
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="admin-page light-background">
+
+  <main class="admin-shell">
+    <section class="admin-hero">
+      <div class="container">
+        <div class="admin-hero-bar">
+          <div>
+            <p class="admin-kicker">Portfolio Manager</p>
+            <h1>Edit the portfolio without touching code</h1>
+            <p class="admin-lead">Update profile text, skills, resume, projects, specialties, contact details, and key images in the browser, then publish the content JSON back to GitHub through Vercel.</p>
+          </div>
+          <div class="admin-hero-actions">
+            <a href="index.html" class="btn btn-primary"><i class="bi bi-eye me-2"></i>View Portfolio</a>
+            <label class="btn btn-outline-primary mb-0" for="import-content-file"><i class="bi bi-upload me-2"></i>Import JSON</label>
+            <input type="file" id="import-content-file" accept="application/json" hidden>
+          </div>
+        </div>
+        <div class="admin-notice">
+          <strong>Important:</strong> this page now publishes to GitHub. Enter the admin secret below before saving. Exporting JSON is still useful as a backup.
+        </div>
+      </div>
+    </section>
+
+    <section class="section pt-0">
+      <div class="container">
+        <form id="portfolio-admin-form" class="admin-form">
+          <div class="admin-actions sticky-top">
+            <div id="admin-status" class="admin-status is-info">Ready to edit. Save to update the portfolio pages in this browser.</div>
+            <div class="admin-action-buttons">
+              <button type="button" class="btn btn-outline-secondary" id="export-content-button"><i class="bi bi-download me-2"></i>Export JSON</button>
+              <button type="button" class="btn btn-outline-danger" id="reset-content-button"><i class="bi bi-arrow-counterclockwise me-2"></i>Reload Published Content</button>
+              <button type="submit" class="btn btn-primary"><i class="bi bi-cloud-upload me-2"></i>Publish to GitHub</button>
+            </div>
+          </div>
+
+          <section class="editor-card">
+            <div class="editor-card-head compact">
+              <div>
+                <p class="editor-eyebrow">Access</p>
+                <h2>Admin secret</h2>
+              </div>
+            </div>
+            <div class="editor-grid editor-grid-single">
+              <div>
+                <label class="form-label" for="admin-secret">Admin secret</label>
+                <input class="form-control" id="admin-secret" type="password" autocomplete="current-password" placeholder="Enter the secret configured in Vercel">
+                <p class="field-hint">This value is only used to authorize publish requests to the Vercel API route.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="editor-card">
+            <div class="editor-card-head">
+              <div>
+                <p class="editor-eyebrow">Site</p>
+                <h2>Brand and SEO</h2>
+              </div>
+            </div>
+            <div class="editor-grid">
+              <div>
+                <label class="form-label" for="site-title">Browser title</label>
+                <input class="form-control" id="site-title" data-field-path="site.title" type="text">
+              </div>
+              <div>
+                <label class="form-label" for="site-keywords">Keywords</label>
+                <input class="form-control" id="site-keywords" data-field-path="site.metaKeywords" type="text">
+              </div>
+              <div class="editor-span-2">
+                <label class="form-label" for="site-description">Meta description</label>
+                <textarea class="form-control" id="site-description" rows="3" data-field-path="site.metaDescription"></textarea>
+              </div>
+            </div>
+          </section>
+
+          <section class="editor-card">
+            <div class="editor-card-head">
+              <div>
+                <p class="editor-eyebrow">Profile</p>
+                <h2>Hero and identity</h2>
+              </div>
+            </div>
+            <div class="editor-grid">
+              <div>
+                <label class="form-label" for="profile-name">Full name</label>
+                <input class="form-control" id="profile-name" data-field-path="profile.name" type="text">
+              </div>
+              <div>
+                <label class="form-label" for="profile-title">Professional title</label>
+                <input class="form-control" id="profile-title" data-field-path="profile.professionalTitle" type="text">
+              </div>
+              <div class="editor-span-2">
+                <label class="form-label" for="profile-roles">Hero rotating roles</label>
+                <textarea class="form-control" id="profile-roles" rows="4" data-field-path="profile.heroRoles" data-field-type="list"></textarea>
+                <p class="field-hint">One role per line.</p>
+              </div>
+              <div>
+                <label class="form-label" for="profile-photo">Profile photo path or data URL</label>
+                <input class="form-control" id="profile-photo" data-field-path="profile.profilePhoto" type="text">
+              </div>
+              <div>
+                <label class="form-label" for="hero-image">Hero image path or data URL</label>
+                <input class="form-control" id="hero-image" data-field-path="profile.heroImage" type="text">
+              </div>
+              <div>
+                <label class="form-label" for="profile-photo-upload">Upload profile photo</label>
+                <input class="form-control" id="profile-photo-upload" type="file" accept="image/*" data-upload-path="profile.profilePhoto">
+              </div>
+              <div>
+                <label class="form-label" for="hero-image-upload">Upload hero image</label>
+                <input class="form-control" id="hero-image-upload" type="file" accept="image/*" data-upload-path="profile.heroImage">
+              </div>
+            </div>
+
+            <div class="editor-subsection">
+              <div class="editor-card-head compact">
+                <div>
+                  <p class="editor-eyebrow">Links</p>
+                  <h3>Social links</h3>
+                </div>
+                <button type="button" class="btn btn-outline-primary btn-sm" data-add-item="socialLinks">Add Social Link</button>
+              </div>
+              <div data-array-editor="socialLinks"></div>
+            </div>
+          </section>
+
+          <section class="editor-card">
+            <div class="editor-card-head">
+              <div>
+                <p class="editor-eyebrow">About</p>
+                <h2>Summary and details</h2>
+              </div>
+            </div>
+            <div class="editor-grid">
+              <div class="editor-span-2">
+                <label class="form-label" for="about-section-description">Section description</label>
+                <textarea class="form-control" id="about-section-description" rows="3" data-field-path="about.sectionDescription"></textarea>
+              </div>
+              <div>
+                <label class="form-label" for="about-heading">Heading</label>
+                <input class="form-control" id="about-heading" data-field-path="about.heading" type="text">
+              </div>
+              <div>
+                <label class="form-label" for="about-intro">Intro paragraph</label>
+                <textarea class="form-control" id="about-intro" rows="4" data-field-path="about.intro"></textarea>
+              </div>
+              <div class="editor-span-2">
+                <label class="form-label" for="about-body">Body paragraph</label>
+                <textarea class="form-control" id="about-body" rows="4" data-field-path="about.body"></textarea>
+              </div>
+            </div>
+
+            <div class="editor-subsection">
+              <div class="editor-card-head compact">
+                <div>
+                  <p class="editor-eyebrow">Facts</p>
+                  <h3>About facts</h3>
+                </div>
+                <button type="button" class="btn btn-outline-primary btn-sm" data-add-item="aboutFacts">Add Fact</button>
+              </div>
+              <div data-array-editor="aboutFacts"></div>
+            </div>
+          </section>
+
+          <section class="editor-card">
+            <div class="editor-card-head">
+              <div>
+                <p class="editor-eyebrow">Skills</p>
+                <h2>Technical and language strengths</h2>
+              </div>
+              <button type="button" class="btn btn-outline-primary btn-sm" data-add-item="skills">Add Skill</button>
+            </div>
+            <div class="editor-grid editor-grid-single">
+              <div>
+                <label class="form-label" for="skills-section-description">Section description</label>
+                <textarea class="form-control" id="skills-section-description" rows="3" data-field-path="skills.sectionDescription"></textarea>
+              </div>
+            </div>
+            <div data-array-editor="skills"></div>
+          </section>
+
+          <section class="editor-card">
+            <div class="editor-card-head">
+              <div>
+                <p class="editor-eyebrow">Resume</p>
+                <h2>Experience and qualifications</h2>
+              </div>
+            </div>
+            <div class="editor-grid">
+              <div class="editor-span-2">
+                <label class="form-label" for="resume-section-description">Section description</label>
+                <textarea class="form-control" id="resume-section-description" rows="3" data-field-path="resume.sectionDescription"></textarea>
+              </div>
+              <div>
+                <label class="form-label" for="resume-url">Resume file or link</label>
+                <input class="form-control" id="resume-url" data-field-path="resume.resumeUrl" type="text">
+              </div>
+              <div>
+                <label class="form-label" for="summary-title">Summary name</label>
+                <input class="form-control" id="summary-title" data-field-path="resume.summaryTitle" type="text">
+              </div>
+              <div class="editor-span-2">
+                <label class="form-label" for="summary-text">Summary text</label>
+                <textarea class="form-control" id="summary-text" rows="4" data-field-path="resume.summaryText"></textarea>
+              </div>
+              <div class="editor-span-2">
+                <label class="form-label" for="summary-points">Summary details</label>
+                <textarea class="form-control" id="summary-points" rows="4" data-field-path="resume.summaryPoints" data-field-type="list"></textarea>
+                <p class="field-hint">One item per line. Full URLs become links.</p>
+              </div>
+              <div class="editor-span-2">
+                <label class="form-label" for="certifications">Certifications</label>
+                <textarea class="form-control" id="certifications" rows="4" data-field-path="resume.certifications" data-field-type="list"></textarea>
+              </div>
+            </div>
+
+            <div class="editor-subsection">
+              <div class="editor-card-head compact">
+                <div>
+                  <p class="editor-eyebrow">Education</p>
+                  <h3>Academic background</h3>
+                </div>
+                <button type="button" class="btn btn-outline-primary btn-sm" data-add-item="education">Add Education</button>
+              </div>
+              <div data-array-editor="education"></div>
+            </div>
+
+            <div class="editor-subsection">
+              <div class="editor-card-head compact">
+                <div>
+                  <p class="editor-eyebrow">Experience</p>
+                  <h3>Professional experience</h3>
+                </div>
+                <button type="button" class="btn btn-outline-primary btn-sm" data-add-item="experiences">Add Experience</button>
+              </div>
+              <div data-array-editor="experiences"></div>
+            </div>
+          </section>
+
+          <section class="editor-card">
+            <div class="editor-card-head">
+              <div>
+                <p class="editor-eyebrow">Projects</p>
+                <h2>Portfolio cards and detail pages</h2>
+              </div>
+              <button type="button" class="btn btn-outline-primary btn-sm" data-add-item="projects">Add Project</button>
+            </div>
+            <div class="editor-grid editor-grid-single">
+              <div>
+                <label class="form-label" for="portfolio-section-description">Section description</label>
+                <textarea class="form-control" id="portfolio-section-description" rows="3" data-field-path="portfolio.sectionDescription"></textarea>
+              </div>
+            </div>
+            <div data-array-editor="projects"></div>
+          </section>
+
+          <section class="editor-card">
+            <div class="editor-card-head">
+              <div>
+                <p class="editor-eyebrow">Specialties</p>
+                <h2>Service highlights</h2>
+              </div>
+              <button type="button" class="btn btn-outline-primary btn-sm" data-add-item="specialties">Add Specialty</button>
+            </div>
+            <div class="editor-grid editor-grid-single">
+              <div>
+                <label class="form-label" for="specialties-section-description">Section description</label>
+                <textarea class="form-control" id="specialties-section-description" rows="3" data-field-path="specialties.sectionDescription"></textarea>
+              </div>
+            </div>
+            <div data-array-editor="specialties"></div>
+          </section>
+
+          <section class="editor-card">
+            <div class="editor-card-head">
+              <div>
+                <p class="editor-eyebrow">Contact</p>
+                <h2>Reach-out details</h2>
+              </div>
+            </div>
+            <div class="editor-grid">
+              <div class="editor-span-2">
+                <label class="form-label" for="contact-section-description">Section description</label>
+                <textarea class="form-control" id="contact-section-description" rows="3" data-field-path="contact.sectionDescription"></textarea>
+              </div>
+              <div>
+                <label class="form-label" for="contact-location">Location</label>
+                <input class="form-control" id="contact-location" data-field-path="contact.location" type="text">
+              </div>
+              <div>
+                <label class="form-label" for="contact-phone">Phone</label>
+                <input class="form-control" id="contact-phone" data-field-path="contact.phone" type="text">
+              </div>
+              <div>
+                <label class="form-label" for="contact-email">Email</label>
+                <input class="form-control" id="contact-email" data-field-path="contact.email" type="email">
+              </div>
+              <div>
+                <label class="form-label" for="contact-linkedin-label">LinkedIn label</label>
+                <input class="form-control" id="contact-linkedin-label" data-field-path="contact.linkedinLabel" type="text">
+              </div>
+              <div class="editor-span-2">
+                <label class="form-label" for="contact-linkedin-url">LinkedIn URL</label>
+                <input class="form-control" id="contact-linkedin-url" data-field-path="contact.linkedinUrl" type="text">
+              </div>
+              <div class="editor-span-2">
+                <label class="form-label" for="contact-map">Google Maps embed URL</label>
+                <textarea class="form-control" id="contact-map" rows="4" data-field-path="contact.mapEmbed"></textarea>
+              </div>
+            </div>
+          </section>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/portfolio-content.js"></script>
+  <script src="assets/js/portfolio-admin.js"></script>
+
+</body>
+
+</html>
